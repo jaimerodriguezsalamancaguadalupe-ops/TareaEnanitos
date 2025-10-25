@@ -1,0 +1,146 @@
+/* 
+   Espacio útil: 1280px-20=1260 
+   Ancho de la caja: 1280 + (10*2) = 1300px */
+body {
+    width: 1280px;
+    height: 800px;
+    border: 10px solid black;
+    margin: 0 auto;
+    text-align: center;
+}
+
+
+.grupo{
+    
+    
+    height: 300px;
+    width: 1000px;
+    margin: 0 130px;
+    padding: 0 10px 10px;
+    background-color: antiquewhite;
+
+}
+/* Si fuera  ".grupo  * " cogería todos los hijos directos y nietos  */
+.grupo > *{
+    background-color: azure;
+                        
+}
+
+/* div> span, div> div{
+     position: relative;
+    display: inline-block;
+    width: 140px;
+    height: 250px;
+    padding: 4px 10px; /* Punto 4 
+    margin: 40px 20px; /* Punto 5 
+}*/
+ 
+/* #gruñon{ Punto 6 
+    position: absolute;
+    right: 110px;
+    top: 230px;
+
+} */
+
+/* #gruñon{ Primera prueba Punto 7 
+    position: absolute;
+    right: 20px;
+    top: 240px;
+
+} */
+
+/* #grupoBloque{ Segunda prueba punto 7 
+    position: relative;
+    width: 200px;
+    height: 300px;
+ 
+}*/
+/* Punto 8: Flotamos las cajas*/
+
+/* .grupoBloque >*{
+    float: left;
+    width: 140px;
+    height: 250px;
+    padding: 4px 10px;
+    margin: 40px 20px;
+
+} 
+.grupoLinea> *{
+    float: left;
+    width: 140px;
+    height: 250px;
+    padding: 4px 10px;
+    margin: 40px 20px;
+
+}  */
+/* Quitamos la altura al DIV que contiene las cajas en bloque. */
+.grupoBloque{
+    /* height: 300px; */
+    overflow: hidden;
+    width: 1000px;
+    margin: 0 130px;
+    padding: 0 10px 10px;
+}
+
+/* Punto 9 Flotamos (float:right). Colocamos las camas pegadas a la pared derecha. */
+
+.grupoBloque >*{
+    float: right;
+    width: 140px;
+    height: 250px;
+    padding: 4px 10px;
+    margin: 40px 20px;
+
+} 
+.grupoLinea> *{
+    float: right;
+    width: 140px;
+    height: 250px;
+    padding: 4px 10px;
+    margin: 40px 20px;
+
+}
+
+/* Punto 10 La cama de Timido */
+
+#timido{
+     position: absolute;
+     top: 130px;
+     opacity: 0;
+     /* También se puede utilizar visibility: hidden */
+
+}
+
+/* Punto 11 */
+
+.grupo>*::first-letter{
+    font-size: 2em;        /* letra más grande */
+    color: green;
+
+}
+/* Punto 12 */
+
+span:nth-child(even){
+    background-color: #F1FEE3 ;
+}
+
+#gruñon {
+  background-color: #D6234A !important;
+}
+/* Punto 14 */
+
+/* .grupoLinea span{
+    border: 1px solid black;
+    width: 520px;
+    margin: 0 auto;
+}
+ */
+
+/* Punto 15 */
+/* .grupoLinea >*{
+    border: 1px solid black;
+  padding: 0 15px;
+  width: 520px;
+  margin: 0 auto;
+} */
+
